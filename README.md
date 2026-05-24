@@ -191,7 +191,7 @@ Módulo para importar datos externos.
 # 📂 Estructura del proyecto
 
 ```bash
-angular-shop/
+PlataformaE-commerceAngular/
 │
 ├── src/
 │   ├── app/
@@ -230,7 +230,7 @@ angular-shop/
 ## 1️⃣ Clonar repositorio
 
 ```bash
-git clone https://github.com/jlozoya/angular-shop
+git clone https://github.com/isairey/PlataformaE-commerceAngular
 ```
 
 ---
@@ -238,7 +238,7 @@ git clone https://github.com/jlozoya/angular-shop
 ## 2️⃣ Entrar al proyecto
 
 ```bash
-cd angular-shop
+cd PlataformaE-commerceAngular
 ```
 
 ---
@@ -389,7 +389,7 @@ git push origin feature/nueva-funcionalidad
 
 <div align="center">
 
-## Angular E-Commerce Developer
+## Isai Reyes - Angular E-Commerce Developer
 
 Desarrollador apasionado por aplicaciones web modernas, e-commerce y experiencias dinámicas de usuario 🚀
 
